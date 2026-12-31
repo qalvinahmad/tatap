@@ -61,6 +61,30 @@ To remove it: Face → **Delete All Data**, then move the app to the Trash.
 - Accuracy has not been measured. The Measure page lets you measure it on your own Mac.
 - The app is in English, and in Indonesian on Macs set to Indonesian.
 
+## Features
+
+- Recognises the owner's face from the menu bar
+- Works while the Mac is locked
+- Everything stays on the Mac: no network, no stored pictures
+- Packages for Apple silicon and Intel Macs with a T2 chip
+- Uses the built-in camera only
+
+## Tech stack
+
+Swift · Python
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
+## Source code
+
+The source code is kept in a **private repository**. It is available on request for hiring and
+client reviews.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
+
 ## Licences
 
 The app is © 2026 Alvin Ahmad. Face model: AuraFace v1 by fal, Apache-2.0. The full
