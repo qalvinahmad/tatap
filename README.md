@@ -7,6 +7,18 @@ Everything stays on the Mac: no network, no stored pictures.
 
 <img src="docs/window.jpg" width="420" alt="Tatap's window with the Add Your Face button">
 
+## Previews
+
+| | |
+|---|---|
+| ![General page: when to look and how strict to be](assets/previews/preview-1.png) | ![The two eyes: looking, asking and answering](assets/previews/preview-2.png) |
+| ![Face page](assets/previews/preview-3.png) | ![Password page, locked until practice has worked](assets/previews/preview-4.png) |
+| ![Measure page](assets/previews/preview-5.png) | ![Diagnostics page](assets/previews/preview-6.png) |
+
+Taken from the app with no face enrolled. The camera is not shown.
+
+[Watch the demo video](assets/demo.mp4)
+
 ## Download
 
 Packages are published on the [Releases](https://github.com/qalvinahmad/tatap/releases) page.
