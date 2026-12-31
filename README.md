@@ -5,6 +5,8 @@
 A macOS menu bar app that recognises its owner's face, for Macs that have no Face ID.
 Everything stays on the Mac: no network, no stored pictures.
 
+[Try it in the browser](https://tatap-three.vercel.app): a simulation of the scan and of the window planned for 0.4.
+
 <img src="docs/window.jpg" width="420" alt="Tatap's window with the Add Your Face button">
 
 ## Previews
